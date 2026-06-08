@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portfolio - Web Designer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo -->
+                <div class="logo">
+                    <div class="logo-box">
+                        <img src="data:image/jpeg;base64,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" alt="Logo">
+                    </div>
+                </div>
+
+                <!-- Title and Social Icons -->
+                <div class="header-title">
+                    <h1>Renon C. Inguito</h1>
+                    <p>BSIT Student / Web Designer</p>
+                </div>
+
+                <!-- Social Icons -->
+                <div class="social-icons">
+                    <a href="#" target="_blank" rel="noopener noreferrer" title="Facebook">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="#" target="_blank" rel="noopener noreferrer" title="Twitter">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#" target="_blank" rel="noopener noreferrer" title="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <ul class="nav-links">
+                <li><a href="#home" class="active">HOME</a></li>
+                <li><a href="#about">ABOUT ME</a></li>
+                <li><a href="#projects">PROJECTS</a></li>
+                <li><a href="#skills">SKILLS</a></li>
+                <li><a href="#achievements">ACHIEVEMENTS</a></li>
+                <li><a href="#contact">CONTACT</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section / Banner -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <button class="arrow-btn prev"><i class="fas fa-chevron-left"></i></button>
+            <div class="hero-text">
+                <h2>Hello Developers</h2>
+                <p>Hi, I’m Renon — a passionate web designer and developer focused on building clean, responsive websites that make a strong first impression.</p>
+            </div>
+            <button class="arrow-btn next"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <!-- Profile Image -->
+                <div class="about-image">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTrPul4wvSY6cYwr5_Q0r7ydH7wzerk_Hw3g&s" alt="Profile" class="profile-img">
+                </div>
+
+                <!-- About Text -->
+                <div class="about-text">
+                    <h2>ABOUT ME</h2>
+                    <p>I am a passionate web developer and designer with expertise in creating responsive, user-friendly websites. My journey in web development has been exciting, and I continuously strive to improve my skills.</p>
+                    <p>I believe in writing clean, efficient code and creating beautiful designs that provide excellent user experiences. Let's collaborate and bring your ideas to life!</p>
+                    <button class="btn-read-more">READ MORE</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2>PROJECTS</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <h3>E-Commerce Platform</h3>
+                    <p>Built a full-featured e-commerce website with product catalog, shopping cart, and secure checkout</p>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <h3>Blog Application</h3>
+                    <p>Developed a dynamic blog platform with user authentication and comment functionality</p>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <h3>Task Management App</h3>
+                    <p>Created a productivity application with real-time task updates and database integration</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills & Achievements Section -->
+    <section id="skills" class="skills-achievements">
+        <div class="container">
+            <div class="skills-achievements-grid">
+                <!-- Skills -->
+                <div class="skills-section">
+                    <h2>SKILLS</h2>
+                    <ul>
+                        <li>HTML5 & Semantic Markup</li>
+                        <li>CSS3 & Responsive Design</li>
+                        <li>JavaScript ES6+</li>
+                        <li>Web Development</li>
+                    </ul>
+                </div>
+
+                <!-- Achievements -->
+                <div id="achievements" class="achievements-section">
+                    <h2>ACHIEVEMENTS</h2>
+                    <ul>
+                        <li>Dean's List Honor Student</li>
+                        <li>Web Design Competition Winner</li>
+                        <li>Open Source Contributor</li>
+                        <li>Tech Internship Completion</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>CONTACT ME</h2>
+            <div class="contact-content">
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" name="email" aria-label="Email" placeholder="your.email@example.com" required>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <input type="tel" name="phone" aria-label="Phone" placeholder="(123) 456-7890" required>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <input type="text" name="location" aria-label="Location" placeholder="City, Country" required>
+                    </div>
+                </div>
+
+                <!-- Message Form -->
+                <div class="message-form">
+                    <h3>MESSAGE FORM</h3>
+                    <form id="contact-form">
+                        <textarea name="message" aria-label="Message" placeholder="Your message here..." rows="4" required></textarea>
+                        <button type="submit" class="btn-submit">SEND</button>
+                    </form>
+                    <div id="form-status" class="form-status" aria-live="polite"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 Renon C. Inguito. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <span>|</span>
+                    <a href="#">Terms of Use</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
